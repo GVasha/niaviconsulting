@@ -1,4 +1,36 @@
 {
-  "title": "Niavi Consulting | GreenStream Consulting",
-  "description": "Our mission is to provide innovative solutions that contribute to a greener and more sustainable future. Explore our projects and services to discover how we can help you make a positive impact."
+  "title": "Niavi Consulting | GreenStream Consulting — Sustainability & Climate Experts",
+  "description": "Our mission is to provide innovative solutions that contribute to a greener and more sustainable future. Explore our projects and services to discover how we can help you make a positive impact.",
+  "keywords": "Niavi Consulting, GreenStream Consulting, sustainability consulting Georgia, climate consulting Tbilisi, green taxonomy, EDGE certification, energy audit Georgia, GHG inventory, emissions reduction, Paris Agreement, UNFCCC, environmental consulting Caucasus",
+  "siteName": "Niavi Consulting",
+  "twitterSite": "",
+  "shareImage": "https://images.unsplash.com/photo-1508193638397-1c4234db14d8?w=1200&h=630&fit=crop&q=80",
+  "shareImageAlt": "Sustainable landscape — Niavi Consulting environmental expertise",
+  "geoRegion": "GE",
+  "geoPlacename": "Tbilisi",
+  "geoPosition": "41.7151;44.8271",
+  "icbm": "41.7151, 44.8271",
+  "organizationLegalName": "Niavi Consulting LLC",
+  "routes": {
+    "home": {
+      "title": "Niavi Consulting | Sustainability, Climate & Green Finance — Tbilisi, Georgia",
+      "description": "Climate and sustainability consulting in Georgia: green taxonomy, EDGE certification, energy audits, GHG inventories and emissions reduction. Niavi & GreenStream — international expertise with local delivery."
+    },
+    "about": {
+      "title": "About Us | Niavi Consulting — Expert Team & Leadership",
+      "description": "Meet Niavi Consulting’s leadership and technical team: climate transparency, GHG inventories, EDGE, green buildings and sustainability advisory across Georgia and internationally."
+    },
+    "services": {
+      "title": "Services | Green Taxonomy, EDGE, Energy Audit & Climate Consulting",
+      "description": "Green taxonomy alignment, IFC EDGE certification, ASHRAE-level energy audits, corporate GHG inventories and climate change consulting — tailored services for Georgia and the region."
+    },
+    "ourWork": {
+      "title": "Our Work | Portfolio — Sustainability Projects & Certifications",
+      "description": "Selected sustainability projects: taxonomy assessments, EDGE certifications, national GHG inventories, BTR preparation, energy audits and corporate carbon footprints."
+    },
+    "contact": {
+      "title": "Contact | Niavi Consulting — Tbilisi Office",
+      "description": "Contact Niavi Consulting in Tbilisi: sustainability and climate advisory, green finance, EDGE and energy efficiency. Phone +995 577 400094 — we reply within 1–2 business days."
+    }
+  }
 }
