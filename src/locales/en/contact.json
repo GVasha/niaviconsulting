@@ -1,0 +1,45 @@
+{
+  "hero": {
+    "kicker": "Get in Touch",
+    "title": "Contact Us",
+    "lead": "Ready to start your sustainability journey? Reach out to our team and let's explore how we can help your organisation achieve its environmental goals."
+  },
+  "info": {
+    "kicker": "Contact Information",
+    "title": "We'd love to hear from you",
+    "officeAddress": "Office Address",
+    "phone": "Phone",
+    "emailAnna": "Anna Sikharulidze (GreenStream)",
+    "emailNato": "Nato Lomidze (Niavi)",
+    "servicesTitle": "Our Services",
+    "serviceList": [
+      "Green Taxonomy",
+      "EDGE Certification",
+      "Energy Audit",
+      "Emissions Reduction",
+      "Climate Change Consulting"
+    ]
+  },
+  "form": {
+    "successTitle": "Message Sent!",
+    "successBody": "Thank you for reaching out. We'll get back to you shortly.",
+    "sendAnother": "Send another message",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "company": "Organisation / Company",
+    "service": "Service of Interest",
+    "servicePlaceholder": "Select a service...",
+    "serviceOther": "Other / Multiple Services",
+    "message": "Message",
+    "namePlaceholder": "Your name",
+    "companyPlaceholder": "Your organisation",
+    "messagePlaceholder": "Tell us about your project or inquiry...",
+    "submit": "Send Message",
+    "responseNote": "We typically respond within 1–2 business days."
+  },
+  "map": {
+    "city": "Tbilisi, Georgia",
+    "street": "14a Elguja Amashukeli Street, 0186",
+    "openMaps": "Open in Google Maps"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "hero": {
+    "kicker": "What We Offer",
+    "title": "Our Services",
+    "lead": "Comprehensive sustainability consulting across green finance, energy efficiency, GHG management, and climate policy — tailored to your specific needs."
+  },
+  "cta": {
+    "title": "Ready to Discuss Your Project?",
+    "body": "Get in touch with our team to explore how we can tailor our services to your goals.",
+    "button": "Contact Us"
+  },
+  "items": {
+    "green-taxonomy": {
+      "title": "Green Taxonomy",
+      "subtitle": "EU-Aligned Sustainability Classification",
+      "description": "We assist businesses and financial institutions in aligning their activities with the EU Green Taxonomy and emerging national taxonomies, enabling access to green finance and demonstrating genuine environmental sustainability credentials.",
+      "details": [
+        "Screening against EU Taxonomy technical screening criteria",
+        "Do No Significant Harm (DNSH) assessments",
+        "Minimum social safeguards verification",
+        "Taxonomy-aligned reporting and disclosure support",
+        "National green taxonomy alignment (Georgia NBG taxonomy)",
+        "Green bond and loan framework development"
+      ]
+    },
+    "edge": {
+      "title": "EDGE Certification",
+      "subtitle": "Excellence in Design for Greater Efficiencies",
+      "description": "EDGE is the IFC green building certification system focused on making buildings resource-efficient. Our certified EDGE Expert guides clients through the full certification journey — from design to verification.",
+      "details": [
+        "EDGE feasibility studies and preliminary assessments",
+        "Energy, water and materials efficiency analysis",
+        "EDGE App modeling and optimization",
+        "Design-stage and post-construction audits",
+        "Coordination with EDGE Auditors and certification bodies",
+        "Applicable to residential, commercial, hotel and industrial buildings"
+      ]
+    },
+    "energy-audit": {
+      "title": "Energy Audit",
+      "subtitle": "Comprehensive Energy Performance Assessment",
+      "description": "Our energy audits provide a thorough analysis of energy consumption patterns, identify efficiency improvement opportunities, and deliver actionable recommendations aligned with international standards and regulatory requirements.",
+      "details": [
+        "Level 1, 2, and 3 energy audits (ASHRAE standards)",
+        "Building energy performance benchmarking",
+        "Equipment and systems efficiency assessment",
+        "Renewable energy integration feasibility",
+        "Energy management system (ISO 50001) support",
+        "Cost-benefit analysis of efficiency measures"
+      ]
+    },
+    "emissions": {
+      "title": "Emissions Reduction",
+      "subtitle": "GHG Inventory & Mitigation Planning",
+      "description": "We develop rigorous GHG inventories and mitigation strategies for both national and corporate clients, applying internationally recognised methodologies and standards to support credible, verifiable emissions reduction.",
+      "details": [
+        "National and subnational GHG inventory development (IPCC guidelines)",
+        "Corporate GHG inventories (ISO 14064, GHG Protocol)",
+        "Sectoral coverage: Energy, IPPU, Agriculture, FOLU, Waste",
+        "Mitigation action design and implementation support",
+        "MRV system development (monitoring, reporting, verification)",
+        "Carbon market readiness and Article 6 mechanisms"
+      ]
+    },
+    "climate": {
+      "title": "Climate Change Consulting",
+      "subtitle": "Policy, Finance & Transparency",
+      "description": "Drawing on decades of direct engagement with the UNFCCC and international climate institutions, we provide strategic consulting on climate policy, transparency frameworks, climate finance, and the Paris Agreement implementation.",
+      "details": [
+        "Paris Agreement Article 6.4 mechanism support",
+        "National climate policy development and review",
+        "Biennial Transparency Report (BTR) preparation",
+        "Enhanced Transparency Framework (ETF) implementation",
+        "Climate finance access and project development",
+        "Climate modelling: MARKAL/TIMES, LEAP, MAGICC/SCENGEN and more"
+      ]
+    }
+  }
+}
