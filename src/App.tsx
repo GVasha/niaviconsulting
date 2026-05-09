@@ -1,8 +1,8 @@
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
 import { useEffect } from 'react'
+import { useTranslation } from 'react-i18next'
 import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
-import { DocumentMeta } from './components/DocumentMeta'
 import { Home } from './pages/Home'
 import { About } from './pages/About'
 import { Services } from './pages/Services'
@@ -12,6 +12,16 @@ import { Contact } from './pages/Contact'
 function ScrollToTop() {
   const { pathname } = useLocation()
   useEffect(() => { window.scrollTo(0, 0) }, [pathname])
+  return null
+}
+
+function DocumentMeta() {
+  const { i18n, t } = useTranslation()
+  useEffect(() => {
+    document.title = t('meta.title')
+    const meta = document.querySelector('meta[name="description"]')
+    if (meta) meta.setAttribute('content', t('meta.description'))
+  }, [i18n.language, t])
   return null
 }
 

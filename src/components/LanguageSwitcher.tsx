@@ -1,38 +1,31 @@
 import { useTranslation } from 'react-i18next'
 
-export function LanguageSwitcher() {
-  const { i18n, t } = useTranslation()
-  const active: 'en' | 'ka' = i18n.language.startsWith('ka') ? 'ka' : 'en'
+export function LanguageSwitcher({ className = '' }: { className?: string }) {
+  const { i18n } = useTranslation()
+  const lng = i18n.language.startsWith('ka') ? 'ka' : 'en'
 
-  const setLang = (lng: 'en' | 'ka') => {
-    void i18n.changeLanguage(lng)
-  }
+  const btn =
+    'min-w-[2.25rem] rounded-full px-2.5 py-1.5 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a7a4a]/40'
 
   return (
     <div
-      className="flex items-center gap-0.5 rounded-full border border-gray-200 bg-gray-50/90 p-0.5 text-xs font-semibold shadow-sm"
+      className={`flex shrink-0 items-center rounded-full border border-gray-200 bg-gray-50 p-0.5 text-xs font-semibold ${className}`}
       role="group"
-      aria-label={t('nav.language')}
+      aria-label="Language"
     >
       <button
         type="button"
-        onClick={() => setLang('en')}
-        className={`rounded-full px-2.5 py-1.5 transition-colors ${
-          active === 'en' ? 'bg-white text-[#0d3d24] shadow-sm' : 'text-[#3d524a] hover:text-[#0d3d24]'
-        }`}
-        aria-pressed={active === 'en'}
+        className={`${btn} ${lng === 'en' ? 'bg-white text-[#0d3d24] shadow-sm' : 'text-[#3d524a] hover:text-[#0d3d24]'}`}
+        onClick={() => void i18n.changeLanguage('en')}
       >
         EN
       </button>
       <button
         type="button"
-        onClick={() => setLang('ka')}
-        className={`rounded-full px-2.5 py-1.5 transition-colors ${
-          active === 'ka' ? 'bg-white text-[#0d3d24] shadow-sm' : 'text-[#3d524a] hover:text-[#0d3d24]'
-        }`}
-        aria-pressed={active === 'ka'}
+        className={`${btn} ${lng === 'ka' ? 'bg-white text-[#0d3d24] shadow-sm' : 'text-[#3d524a] hover:text-[#0d3d24]'}`}
+        onClick={() => void i18n.changeLanguage('ka')}
       >
-        ქართ
+        KA
       </button>
     </div>
   )

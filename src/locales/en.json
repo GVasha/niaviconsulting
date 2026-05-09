@@ -1,0 +1,319 @@
+{
+  "lang": { "en": "English", "ka": "Georgian" },
+  "nav": {
+    "about": "About us",
+    "services": "Services",
+    "ourWork": "Our work",
+    "contact": "Contact",
+    "toggleMenu": "Toggle menu",
+    "logoAlt": "Niavi Consulting and GreenStream Consulting"
+  },
+  "footer": {
+    "tagline": "Empowering Change — providing innovative solutions that contribute to a greener and more sustainable future.",
+    "navigation": "Navigation",
+    "home": "Home",
+    "contact": "Contact",
+    "address": "14a Elguja Amashukeli Street, 0186, Tbilisi, Georgia",
+    "copyright": "© {{year}} Niavi Consulting LLC | GreenStream Consulting LLC. All rights reserved.",
+    "location": "Tbilisi, Georgia"
+  },
+  "home": {
+    "hero": {
+      "kicker": "Climate & Sustainability Consulting · Tbilisi, Georgia",
+      "titleLine1": "Empowering",
+      "titleLine2": "Change",
+      "mission": "Our mission is to provide innovative solutions that contribute to a greener and more sustainable future. Explore our projects and services to discover how we can help you make a positive impact.",
+      "ctaServices": "Our Services",
+      "ctaContact": "Get in Touch",
+      "scroll": "Scroll"
+    },
+    "alt": { "wind": "Wind energy", "solar": "Solar panels" },
+    "services": {
+      "kicker": "What We Do",
+      "title": "Sustainability Services",
+      "intro": "End-to-end consulting for climate, energy, and green finance — helping organisations navigate the path to sustainability.",
+      "greenTaxonomy": { "title": "Green Taxonomy", "desc": "EU-aligned green taxonomy assessments to help businesses demonstrate environmental sustainability." },
+      "edge": { "title": "EDGE Certification", "desc": "Excellence in Design for Greater Efficiencies — green building certification for resource efficiency." },
+      "energyAudit": { "title": "Energy Audit", "desc": "Comprehensive energy audits identifying efficiency opportunities and regulatory compliance pathways." },
+      "emissions": { "title": "Emissions Reduction", "desc": "Strategic GHG inventory development and mitigation planning aligned with international standards." },
+      "climate": { "title": "Climate Change Consulting", "desc": "Expert guidance on climate policy, Paris Agreement frameworks, and transparency reporting." },
+      "ctaCardTitle": "Ready to start?",
+      "ctaCardBody": "Let's discuss how our expertise can help your organization achieve its sustainability goals.",
+      "ctaCardBtn": "Contact us"
+    },
+    "advantage": {
+      "kicker": "Our Advantage",
+      "title": "Trusted Partners in Green Finance",
+      "body": "We provide access to a distinguished team of highly experienced local and international experts with deep sector-specific knowledge and a proven track record in delivering impactful results.",
+      "meetTeam": "Meet the team",
+      "statClient": "Client Satisfaction",
+      "statYears": "Years Combined Experience",
+      "statIntl": "Years International Consultancy",
+      "statUnfccc": "Years UNFCCC Expert"
+    },
+    "workCta": {
+      "title": "Explore Our Work",
+      "body": "Discover the projects and initiatives where we have helped clients achieve measurable sustainability outcomes.",
+      "btn": "View Our Projects"
+    }
+  },
+  "about": {
+    "hero": {
+      "kicker": "About Us",
+      "title": "Turning Potential into Opportunity",
+      "lead": "We provide access to a distinguished team of highly experienced local and international experts with deep sector-specific knowledge and a proven track record in delivering impactful results.",
+      "alt": "Team collaboration"
+    },
+    "advantageSection": { "kicker": "Our Advantage", "title": "Why Choose Niavi Consulting" },
+    "advantages": {
+      "proven": {
+        "title": "Proven Results",
+        "desc": "With a track record of 100% client satisfaction, Niavi Consulting guarantees consistent, high-quality outcomes across complex projects and certification processes."
+      },
+      "tailored": {
+        "title": "Tailored & Flexible Service",
+        "desc": "Every client is unique. We fully adapt to your goals, schedules and requirements, ensuring that our work aligns perfectly with your priorities."
+      },
+      "deep": {
+        "title": "Deep Involvement",
+        "desc": "Our team remains closely integrated into each project, applying rigorous quality control at every stage. This hands-on involvement allows us to detect and resolve issues early, ensuring accuracy, reliability and efficiency."
+      },
+      "team": {
+        "title": "Dedicated Expert Team",
+        "desc": "We assign the full capacity of our experienced professionals to each engagement, guaranteeing meticulous execution and consistent support throughout the project lifecycle."
+      }
+    },
+    "leadership": { "kicker": "Leadership", "title": "Executive Management" },
+    "anna": {
+      "name": "Anna Sikharulidze",
+      "credentials": "PhD in Applied Mathematics",
+      "role": "Founder & CEO, GreenStream Consulting LLC",
+      "bio": "Climate change and sustainability professional with over 20 years of experience, including 15 years in international climate-related consultancy and 9 years as an international consultant to the UNFCCC Secretariat under the Enhanced Transparency Framework of the Paris Agreement.",
+      "expertise": [
+        "Development of national and subnational GHG inventories",
+        "Corporate GHG inventories and application of international standards (ISO 14064, GHG Protocol)",
+        "Climate and energy modeling and decision-support systems, including MARKAL/TIMES, LEAP, GACMO, EX-Act, WEAP, COPERT, CRopWat, AquaCrop, PRECIS, and MAGICC/SCENGEN",
+        "Development and application of mitigation and impact assessment methodologies, including CDM methodologies, methodologies under Article 6.4 of the Paris Agreement, and IFI standards",
+        "Comprehensive sectoral coverage: Energy; IPPU; Agriculture; Forestry and Land Use; and Waste",
+        "Monitoring, reporting, and verification (MRV), including EVO/AEE CVMP",
+        "Climate finance and carbon markets; Article 6.4 expert reviewer"
+      ]
+    },
+    "nato": {
+      "name": "Nato Lomidze",
+      "role": "Founder & CEO of Niavi Consulting LLC",
+      "bio": "12+ years of experience in sustainability and GHG Mitigation. 18+ years of experience in analytics and end-to-end product development and management within the telecommunications industry.",
+      "expertise": [
+        "Certified EDGE Expert (EE-GEO-250327-2834)",
+        "Certified by GHG Management Institute in Energy (Cert. of Proficiency 511 IPCC), Cross-cutting issues (501 IPCC) and Forestry and Other Land Uses Sector (541 IPCC)",
+        "Certified by UNFCCC to carry out technical review of national communications and Biennial Reports by annex 1 countries",
+        "Certified by UNFCCC to carry out technical analysis of BURs by non-annex 1 countries for mitigation actions"
+      ]
+    },
+    "admin": {
+      "kicker": "Team",
+      "title": "Administration",
+      "anuki": { "name": "Anuki Tkeshelashvili", "role": "Administrative Manager" },
+      "zizi": { "name": "Zizi Chkhaidze", "role": "Legal Advisor" }
+    },
+    "technical": {
+      "kicker": "Team",
+      "title": "Technical Team",
+      "luka": { "name": "Luka Vashakidze", "role": "Green Business Expert" },
+      "alina": { "name": "Alina Akopian", "role": "Green Business Expert" },
+      "david": { "name": "David Kuchukhidze", "role": "Green Business Expert" },
+      "nodar": { "name": "Nodar Kevkhishvili", "role": "Senior Energy Consultant" }
+    },
+    "partners": {
+      "kicker": "Affiliations",
+      "title": "Our Partners",
+      "items": ["UNFCCC", "GHG Management Institute", "EDGE / IFC", "Paris Agreement Article 6.4", "ISO 14064 / GHG Protocol"]
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "kicker": "What We Offer",
+      "title": "Our Services",
+      "lead": "Comprehensive sustainability consulting across green finance, energy efficiency, GHG management, and climate policy — tailored to your specific needs.",
+      "alt": "Wind turbines"
+    },
+    "cta": {
+      "title": "Ready to Discuss Your Project?",
+      "body": "Get in touch with our team to explore how we can tailor our services to your goals.",
+      "btn": "Contact Us"
+    },
+    "greenTaxonomy": {
+      "title": "Green Taxonomy",
+      "subtitle": "EU-Aligned Sustainability Classification",
+      "description": "We assist businesses and financial institutions in aligning their activities with the EU Green Taxonomy and emerging national taxonomies, enabling access to green finance and demonstrating genuine environmental sustainability credentials.",
+      "details": [
+        "Screening against EU Taxonomy technical screening criteria",
+        "Do No Significant Harm (DNSH) assessments",
+        "Minimum social safeguards verification",
+        "Taxonomy-aligned reporting and disclosure support",
+        "National green taxonomy alignment (Georgia NBG taxonomy)",
+        "Green bond and loan framework development"
+      ]
+    },
+    "edge": {
+      "title": "EDGE Certification",
+      "subtitle": "Excellence in Design for Greater Efficiencies",
+      "description": "EDGE is the IFC green building certification system focused on making buildings resource-efficient. Our certified EDGE Expert guides clients through the full certification journey — from design to verification.",
+      "details": [
+        "EDGE feasibility studies and preliminary assessments",
+        "Energy, water and materials efficiency analysis",
+        "EDGE App modeling and optimization",
+        "Design-stage and post-construction audits",
+        "Coordination with EDGE Auditors and certification bodies",
+        "Applicable to residential, commercial, hotel and industrial buildings"
+      ]
+    },
+    "energyAudit": {
+      "title": "Energy Audit",
+      "subtitle": "Comprehensive Energy Performance Assessment",
+      "description": "Our energy audits provide a thorough analysis of energy consumption patterns, identify efficiency improvement opportunities, and deliver actionable recommendations aligned with international standards and regulatory requirements.",
+      "details": [
+        "Level 1, 2, and 3 energy audits (ASHRAE standards)",
+        "Building energy performance benchmarking",
+        "Equipment and systems efficiency assessment",
+        "Renewable energy integration feasibility",
+        "Energy management system (ISO 50001) support",
+        "Cost-benefit analysis of efficiency measures"
+      ]
+    },
+    "emissions": {
+      "title": "Emissions Reduction",
+      "subtitle": "GHG Inventory & Mitigation Planning",
+      "description": "We develop rigorous GHG inventories and mitigation strategies for both national and corporate clients, applying internationally recognised methodologies and standards to support credible, verifiable emissions reduction.",
+      "details": [
+        "National and subnational GHG inventory development (IPCC guidelines)",
+        "Corporate GHG inventories (ISO 14064, GHG Protocol)",
+        "Sectoral coverage: Energy, IPPU, Agriculture, FOLU, Waste",
+        "Mitigation action design and implementation support",
+        "MRV system development (monitoring, reporting, verification)",
+        "Carbon market readiness and Article 6 mechanisms"
+      ]
+    },
+    "climate": {
+      "title": "Climate Change Consulting",
+      "subtitle": "Policy, Finance & Transparency",
+      "description": "Drawing on decades of direct engagement with the UNFCCC and international climate institutions, we provide strategic consulting on climate policy, transparency frameworks, climate finance, and the Paris Agreement implementation.",
+      "details": [
+        "Paris Agreement Article 6.4 mechanism support",
+        "National climate policy development and review",
+        "Biennial Transparency Report (BTR) preparation",
+        "Enhanced Transparency Framework (ETF) implementation",
+        "Climate finance access and project development",
+        "Climate modelling: MARKAL/TIMES, LEAP, MAGICC/SCENGEN and more"
+      ]
+    }
+  },
+  "ourWork": {
+    "hero": {
+      "kicker": "Portfolio",
+      "title": "Our Work",
+      "lead": "A selection of projects and engagements where Niavi Consulting and GreenStream Consulting have delivered measurable sustainability outcomes for our clients.",
+      "alt": "Solar energy"
+    },
+    "stats": {
+      "satisfaction": "Client Satisfaction Rate",
+      "projects": "Completed Projects",
+      "areas": "Service Areas",
+      "years": "Years of Expertise"
+    },
+    "cta": {
+      "title": "Have a Project in Mind?",
+      "body": "We'd love to hear about your sustainability goals and discuss how our team can help.",
+      "btn": "Get in Touch"
+    },
+    "projects": {
+      "p1": {
+        "category": "Green Taxonomy",
+        "title": "Green Taxonomy Alignment Assessment",
+        "description": "Comprehensive assessment of a financial institution's lending portfolio against EU and national green taxonomy criteria, enabling access to green finance instruments.",
+        "tags": ["EU Taxonomy", "Green Finance", "Reporting"]
+      },
+      "p2": {
+        "category": "EDGE Certification",
+        "title": "Residential Complex EDGE Certification",
+        "description": "Full EDGE certification support for a multi-unit residential development in Tbilisi, achieving over 20% resource efficiency in energy, water, and embodied energy.",
+        "tags": ["EDGE", "Green Building", "IFC", "Residential"]
+      },
+      "p3": {
+        "category": "GHG Inventory",
+        "title": "National GHG Inventory Development",
+        "description": "Development of a comprehensive national GHG inventory covering all sectors — Energy, IPPU, Agriculture, FOLU, and Waste — in compliance with IPCC 2006 guidelines.",
+        "tags": ["GHG Inventory", "IPCC", "National", "UNFCCC"]
+      },
+      "p4": {
+        "category": "Climate Consulting",
+        "title": "Biennial Transparency Report Preparation",
+        "description": "End-to-end preparation of a Biennial Transparency Report (BTR) under the Paris Agreement Enhanced Transparency Framework for submission to the UNFCCC.",
+        "tags": ["BTR", "Paris Agreement", "ETF", "Reporting"]
+      },
+      "p5": {
+        "category": "Energy Audit",
+        "title": "Commercial Building Energy Performance Audit",
+        "description": "Detailed energy audit of a large commercial office complex, identifying energy saving measures delivering an estimated 35% reduction in annual energy costs.",
+        "tags": ["Energy Audit", "Commercial", "ASHRAE", "Efficiency"]
+      },
+      "p6": {
+        "category": "Corporate GHG",
+        "title": "Corporate Carbon Footprint Assessment",
+        "description": "Scope 1, 2 and 3 corporate GHG inventory for a major regional company, developed in accordance with the GHG Protocol Corporate Standard and ISO 14064.",
+        "tags": ["ISO 14064", "GHG Protocol", "Corporate", "Scope 3"]
+      }
+    }
+  },
+  "contact": {
+    "hero": {
+      "kicker": "Get in Touch",
+      "title": "Contact Us",
+      "lead": "Ready to start your sustainability journey? Reach out to our team and let's explore how we can help your organisation achieve its environmental goals.",
+      "alt": "Office"
+    },
+    "info": {
+      "kicker": "Contact Information",
+      "title": "We'd love to hear from you",
+      "officeLabel": "Office Address",
+      "phoneLabel": "Phone",
+      "annaLabel": "Anna Sikharulidze (GreenStream)",
+      "natoLabel": "Nato Lomidze (Niavi)",
+      "servicesTitle": "Our Services",
+      "serviceList": ["Green Taxonomy", "EDGE Certification", "Energy Audit", "Emissions Reduction", "Climate Change Consulting"]
+    },
+    "form": {
+      "successTitle": "Message Sent!",
+      "successBody": "Thank you for reaching out. We'll get back to you shortly.",
+      "sendAnother": "Send another message",
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "company": "Organisation / Company",
+      "service": "Service of Interest",
+      "message": "Message",
+      "required": "*",
+      "placeholderName": "Your name",
+      "placeholderEmail": "your@email.com",
+      "placeholderCompany": "Your organisation",
+      "placeholderMessage": "Tell us about your project or inquiry...",
+      "submit": "Send Message",
+      "responseNote": "We typically respond within 1–2 business days.",
+      "selectService": "Select a service...",
+      "svcGreenTaxonomy": "Green Taxonomy",
+      "svcEdge": "EDGE Certification",
+      "svcEnergy": "Energy Audit",
+      "svcEmissions": "Emissions Reduction",
+      "svcClimate": "Climate Change Consulting",
+      "svcOther": "Other / Multiple Services"
+    },
+    "map": {
+      "city": "Tbilisi, Georgia",
+      "street": "14a Elguja Amashukeli Street, 0186",
+      "openMaps": "Open in Google Maps"
+    }
+  },
+  "meta": {
+    "title": "Niavi Consulting | GreenStream Consulting",
+    "description": "Our mission is to provide innovative solutions that contribute to a greener and more sustainable future."
+  }
+}

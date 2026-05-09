@@ -1,25 +1,27 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 
-const footerRoutes = [
-  { labelKey: 'home', to: '/' },
-  { labelKey: 'about', to: '/about' },
-  { labelKey: 'services', to: '/services' },
-  { labelKey: 'ourWork', to: '/our-work' },
-  { labelKey: 'contact', to: '/contact' },
-] as const
+const footerLinks: { to: string; labelKey: string }[] = [
+  { to: '/', labelKey: 'footer.home' },
+  { to: '/about', labelKey: 'nav.about' },
+  { to: '/services', labelKey: 'nav.services' },
+  { to: '/our-work', labelKey: 'nav.ourWork' },
+  { to: '/contact', labelKey: 'footer.contact' },
+]
 
 export function Footer() {
   const { t } = useTranslation()
+
   return (
     <footer className="bg-[#0d3d24] text-white">
       <div className="max-w-7xl mx-auto px-6 lg:px-12 py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+          {/* Brand */}
           <div>
             <div className="inline-block rounded-lg bg-white p-3 mb-4 shadow-sm">
               <img
                 src="/logo-niavi-greenstream.png"
-                alt="Niavi Consulting and GreenStream Consulting"
+                alt={t('nav.logoAlt')}
                 className="h-9 sm:h-10 w-auto max-w-[220px] object-contain object-left"
                 width={220}
                 height={44}
@@ -30,21 +32,27 @@ export function Footer() {
             <p className="text-green-200 text-sm leading-relaxed">{t('footer.tagline')}</p>
           </div>
 
+          {/* Navigation */}
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-widest text-green-400 mb-5">{t('footer.navigation')}</h4>
+            <h4 className="text-xs font-semibold uppercase tracking-widest text-green-400 mb-5">
+              {t('footer.navigation')}
+            </h4>
             <ul className="space-y-2.5">
-              {footerRoutes.map(({ labelKey, to }) => (
+              {footerLinks.map(({ labelKey, to }) => (
                 <li key={to}>
                   <Link to={to} className="text-green-200 hover:text-white text-sm transition-colors">
-                    {t(`nav.${labelKey}`)}
+                    {t(labelKey)}
                   </Link>
                 </li>
               ))}
             </ul>
           </div>
 
+          {/* Contact */}
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-widest text-green-400 mb-5">{t('footer.contactHeading')}</h4>
+            <h4 className="text-xs font-semibold uppercase tracking-widest text-green-400 mb-5">
+              {t('footer.contact')}
+            </h4>
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-sm text-green-200">
                 <svg className="w-4 h-4 mt-0.5 flex-shrink-0 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
