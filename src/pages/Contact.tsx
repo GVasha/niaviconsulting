@@ -52,22 +52,61 @@ const contactRows: {
 
 const serviceSelectOptions = [
   { value: '', labelKey: '' },
+  { value: 'energy-efficiency', labelKey: 'contact.form.svcEnergyEfficiency' },
+  { value: 'green-building-edge', labelKey: 'contact.form.svcGreenBuildingEdge' },
+  { value: 'energy-climate-modelling', labelKey: 'contact.form.svcEnergyClimateModelling' },
+  { value: 'sustainable-advisory', labelKey: 'contact.form.svcSustainableAdvisory' },
   { value: 'green-taxonomy', labelKey: 'contact.form.svcGreenTaxonomy' },
-  { value: 'edge', labelKey: 'contact.form.svcEdge' },
-  { value: 'energy-audit', labelKey: 'contact.form.svcEnergy' },
-  { value: 'emissions', labelKey: 'contact.form.svcEmissions' },
-  { value: 'climate', labelKey: 'contact.form.svcClimate' },
+  { value: 'corporate-ghg', labelKey: 'contact.form.svcCorporateGhg' },
   { value: 'other', labelKey: 'contact.form.svcOther' },
 ] as const
+
+const WEB3FORMS_ACCESS_KEY = 'dfe43644-c1a0-49de-b06c-143acf0ca367'
 
 export function Contact() {
   const { t } = useTranslation()
   const [formData, setFormData] = useState({ name: '', email: '', company: '', service: '', message: '' })
   const [submitted, setSubmitted] = useState(false)
+  const [isSubmitting, setIsSubmitting] = useState(false)
+  const [submitError, setSubmitError] = useState<string | null>(null)
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    setSubmitted(true)
+    setIsSubmitting(true)
+    setSubmitError(null)
+
+    const serviceOption = serviceSelectOptions.find((opt) => opt.value === formData.service)
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          name: formData.name,
+          email: formData.email,
+          message: formData.message,
+          company: formData.company || undefined,
+          service: serviceOption?.labelKey ? t(serviceOption.labelKey) : undefined,
+          subject: `Contact form — ${formData.name}`,
+        }),
+      })
+
+      const result = (await response.json()) as { success?: boolean; message?: string }
+
+      if (!response.ok || !result.success) {
+        throw new Error(result.message ?? 'Submission failed')
+      }
+
+      setSubmitted(true)
+    } catch {
+      setSubmitError(t('contact.form.submitError'))
+    } finally {
+      setIsSubmitting(false)
+    }
   }
 
   const serviceList = t('contact.info.serviceList', { returnObjects: true }) as string[]
@@ -170,6 +209,7 @@ export function Contact() {
                     type="button"
                     onClick={() => {
                       setSubmitted(false)
+                      setSubmitError(null)
                       setFormData({ name: '', email: '', company: '', service: '', message: '' })
                     }}
                     className="mt-8 px-6 py-2.5 rounded-full bg-[#1a7a4a] text-white text-sm font-semibold hover:bg-[#0d5c36] transition-colors"
@@ -249,11 +289,18 @@ export function Contact() {
                     />
                   </div>
 
+                  {submitError ? (
+                    <p className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700" role="alert">
+                      {submitError}
+                    </p>
+                  ) : null}
+
                   <button
                     type="submit"
-                    className="w-full py-4 rounded-xl bg-[#1a7a4a] text-white font-semibold hover:bg-[#0d5c36] transition-all shadow-md hover:shadow-lg hover:-translate-y-0.5 flex items-center justify-center gap-2"
+                    disabled={isSubmitting}
+                    className="w-full py-4 rounded-xl bg-[#1a7a4a] text-white font-semibold hover:bg-[#0d5c36] transition-all shadow-md hover:shadow-lg hover:-translate-y-0.5 flex items-center justify-center gap-2 disabled:cursor-not-allowed disabled:opacity-70 disabled:hover:translate-y-0"
                   >
-                    {t('contact.form.submit')}
+                    {isSubmitting ? t('contact.form.submitting') : t('contact.form.submit')}
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
                     </svg>

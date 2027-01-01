@@ -28,27 +28,29 @@
       "scroll": "Scroll"
     },
     "alt": { "wind": "Wind energy", "solar": "Solar panels" },
+    "turningPotential": {
+      "title": "Turning Potential into Opportunity",
+      "body": "We provide access to a distinguished team of highly experienced local and international experts with deep sector-specific knowledge and a proven track record in delivering impactful results. Our seamless project management capabilities, combined with exceptional flexibility and agility, ensure an efficient and hassle-free experience for our clients, setting us apart as a trusted partner in sustainability and green finance solutions."
+    },
     "services": {
       "kicker": "What We Do",
-      "title": "Sustainability Services",
-      "intro": "End-to-end consulting for climate, energy, and green finance — helping organisations navigate the path to sustainability.",
-      "greenTaxonomy": { "title": "Green Taxonomy", "desc": "EU-aligned green taxonomy assessments to help businesses demonstrate environmental sustainability." },
-      "edge": { "title": "EDGE Certification", "desc": "Excellence in Design for Greater Efficiencies — green building certification for resource efficiency." },
-      "energyAudit": { "title": "Energy Audit", "desc": "Comprehensive energy audits identifying efficiency opportunities and regulatory compliance pathways." },
-      "emissions": { "title": "Emissions Reduction", "desc": "Strategic GHG inventory development and mitigation planning aligned with international standards." },
-      "climate": { "title": "Climate Change Consulting", "desc": "Expert guidance on climate policy, Paris Agreement frameworks, and transparency reporting." },
+      "title": "Our Services",
+      "intro": "We deliver more than technical expertise — we provide a partnership built on trust and quality.",
+      "energyEfficiency": { "title": "Energy Efficiency Consulting", "desc": "Comprehensive EE assessment and optimisation across buildings, transport, agriculture, industry and infrastructure. We evaluate technologies, conduct energy audits, identify efficiency measures and provide actionable recommendations for reducing consumption and operational costs." },
+      "greenBuildingEdge": { "title": "Green Building & EDGE Certification", "desc": "End-to-end support for achieving EDGE certification across residential, commercial and hospitality projects — including modelling, design optimisation, documentation, and coordination with auditors and certifiers." },
+      "energyClimateModelling": { "title": "Energy & Climate Modelling", "desc": "Advanced quantitative analysis using a suite of mathematical and optimisation models, including TIMES-Georgia, to assess long-term energy demand, emissions trajectories, technology pathways and climate-resilient scenarios." },
+      "sustainableDevelopmentAdvisory": { "title": "Sustainable Development Advisory", "desc": "Strategic support to help organisations and government entities integrate sustainability into projects and operations. Guidance on technology selection, environmental impact reduction, and alignment with international sustainability frameworks." },
+      "alignmentGreenTaxonomy": { "title": "Alignment with Green Taxonomy", "desc": "Evaluation of projects for banks, investors and developers against green taxonomy (AFD/NBG/EU) technical criteria and verification of green-loan eligibility. Portfolio screening and identification of potentially green projects." },
+      "corporateGhgInventory": { "title": "Corporate GHG Inventory", "desc": "Development of Corporate Greenhouse Gas inventory using ISO14 Standard and/or GHG protocol . Support in verification process of GHG inventory." },
       "ctaCardTitle": "Ready to start?",
       "ctaCardBody": "Let's discuss how our expertise can help your organization achieve its sustainability goals.",
       "ctaCardBtn": "Contact us"
     },
-    "advantage": {
-      "kicker": "Our Advantage",
-      "title": "Trusted Partners in Green Finance",
-      "body": "We provide access to a distinguished team of highly experienced local and international experts with deep sector-specific knowledge and a proven track record in delivering impactful results.",
+    "team": {
+      "title": "Our Team",
+      "body": "Our multidisciplinary team pairs local insight with international experience across climate policy, green finance, EDGE certification and GHG accounting. From executive leadership and technical specialists to administration and legal support, every engagement is backed by deep expertise and a proven track record.",
       "meetTeam": "Meet the team",
       "statClient": "Client Satisfaction",
-      "statYears": "Years Combined Experience",
-      "statIntl": "Years International Consultancy",
       "statUnfccc": "Years UNFCCC Expert"
     },
     "workCta": {
@@ -60,8 +62,8 @@
   "about": {
     "hero": {
       "kicker": "About Us",
-      "title": "Turning Potential into Opportunity",
-      "lead": "We provide access to a distinguished team of highly experienced local and international experts with deep sector-specific knowledge and a proven track record in delivering impactful results.",
+      "title": "Our Team",
+      "lead": "Our multidisciplinary team pairs local insight with international experience across climate policy, green finance, EDGE certification and GHG accounting. From executive leadership and technical specialists to administration and legal support, every engagement is backed by deep expertise and a proven track record.",
       "alt": "Team collaboration"
     },
     "advantageSection": { "kicker": "Our Advantage", "title": "Why Choose Niavi Consulting" },
@@ -111,30 +113,23 @@
       ]
     },
     "admin": {
-      "kicker": "Team",
       "title": "Administration",
       "anuki": { "name": "Anuki Tkeshelashvili", "role": "Administrative Manager" },
       "zizi": { "name": "Zizi Chkhaidze", "role": "Legal Advisor" }
     },
     "technical": {
-      "kicker": "Team",
       "title": "Technical Team",
       "luka": { "name": "Luka Vashakidze", "role": "Green Business Expert" },
       "alina": { "name": "Alina Akopian", "role": "Green Business Expert" },
       "david": { "name": "David Kuchukhidze", "role": "Green Business Expert" },
       "nodar": { "name": "Nodar Kevkhishvili", "role": "Senior Energy Consultant" }
-    },
-    "partners": {
-      "kicker": "Affiliations",
-      "title": "Our Partners",
-      "items": ["UNFCCC", "GHG Management Institute", "EDGE / IFC", "Paris Agreement Article 6.4", "ISO 14064 / GHG Protocol"]
     }
   },
   "servicesPage": {
     "hero": {
       "kicker": "What We Offer",
       "title": "Our Services",
-      "lead": "Comprehensive sustainability consulting across green finance, energy efficiency, GHG management, and climate policy — tailored to your specific needs.",
+      "lead": "We deliver more than technical expertise — we provide a partnership built on trust and quality.",
       "alt": "Wind turbines"
     },
     "cta": {
@@ -142,83 +137,58 @@
       "body": "Get in touch with our team to explore how we can tailor our services to your goals.",
       "btn": "Contact Us"
     },
-    "greenTaxonomy": {
-      "title": "Green Taxonomy",
-      "subtitle": "EU-Aligned Sustainability Classification",
-      "description": "We assist businesses and financial institutions in aligning their activities with the EU Green Taxonomy and emerging national taxonomies, enabling access to green finance and demonstrating genuine environmental sustainability credentials.",
-      "details": [
-        "Screening against EU Taxonomy technical screening criteria",
-        "Do No Significant Harm (DNSH) assessments",
-        "Minimum social safeguards verification",
-        "Taxonomy-aligned reporting and disclosure support",
-        "National green taxonomy alignment (Georgia NBG taxonomy)",
-        "Green bond and loan framework development"
-      ]
+    "energyEfficiency": {
+      "title": "Energy Efficiency Consulting",
+      "subtitle": "Assessment & optimisation across sectors",
+      "description": "Comprehensive EE assessment and optimisation across buildings, transport, agriculture, industry and infrastructure. We evaluate technologies, conduct energy audits, identify efficiency measures and provide actionable recommendations for reducing consumption and operational costs.",
+      "details": []
     },
-    "edge": {
-      "title": "EDGE Certification",
-      "subtitle": "Excellence in Design for Greater Efficiencies",
-      "description": "EDGE is the IFC green building certification system focused on making buildings resource-efficient. Our certified EDGE Expert guides clients through the full certification journey — from design to verification.",
-      "details": [
-        "EDGE feasibility studies and preliminary assessments",
-        "Energy, water and materials efficiency analysis",
-        "EDGE App modeling and optimization",
-        "Design-stage and post-construction audits",
-        "Coordination with EDGE Auditors and certification bodies",
-        "Applicable to residential, commercial, hotel and industrial buildings"
-      ]
+    "greenBuildingEdge": {
+      "title": "Green Building & EDGE Certification",
+      "subtitle": "Residential, commercial & hospitality",
+      "description": "End-to-end support for achieving EDGE certification across residential, commercial and hospitality projects — including modelling, design optimisation, documentation, and coordination with auditors and certifiers.",
+      "details": []
     },
-    "energyAudit": {
-      "title": "Energy Audit",
-      "subtitle": "Comprehensive Energy Performance Assessment",
-      "description": "Our energy audits provide a thorough analysis of energy consumption patterns, identify efficiency improvement opportunities, and deliver actionable recommendations aligned with international standards and regulatory requirements.",
-      "details": [
-        "Level 1, 2, and 3 energy audits (ASHRAE standards)",
-        "Building energy performance benchmarking",
-        "Equipment and systems efficiency assessment",
-        "Renewable energy integration feasibility",
-        "Energy management system (ISO 50001) support",
-        "Cost-benefit analysis of efficiency measures"
-      ]
+    "energyClimateModelling": {
+      "title": "Energy & Climate Modelling",
+      "subtitle": "TIMES-Georgia & scenarios",
+      "description": "Advanced quantitative analysis using a suite of mathematical and optimisation models, including TIMES-Georgia, to assess long-term energy demand, emissions trajectories, technology pathways and climate-resilient scenarios.",
+      "details": []
     },
-    "emissions": {
-      "title": "Emissions Reduction",
-      "subtitle": "GHG Inventory & Mitigation Planning",
-      "description": "We develop rigorous GHG inventories and mitigation strategies for both national and corporate clients, applying internationally recognised methodologies and standards to support credible, verifiable emissions reduction.",
-      "details": [
-        "National and subnational GHG inventory development (IPCC guidelines)",
-        "Corporate GHG inventories (ISO 14064, GHG Protocol)",
-        "Sectoral coverage: Energy, IPPU, Agriculture, FOLU, Waste",
-        "Mitigation action design and implementation support",
-        "MRV system development (monitoring, reporting, verification)",
-        "Carbon market readiness and Article 6 mechanisms"
-      ]
+    "sustainableDevelopmentAdvisory": {
+      "title": "Sustainable Development Advisory",
+      "subtitle": "Strategy for organisations & government",
+      "description": "Strategic support to help organisations and government entities integrate sustainability into projects and operations. Guidance on technology selection, environmental impact reduction, and alignment with international sustainability frameworks.",
+      "details": []
     },
-    "climate": {
-      "title": "Climate Change Consulting",
-      "subtitle": "Policy, Finance & Transparency",
-      "description": "Drawing on decades of direct engagement with the UNFCCC and international climate institutions, we provide strategic consulting on climate policy, transparency frameworks, climate finance, and the Paris Agreement implementation.",
-      "details": [
-        "Paris Agreement Article 6.4 mechanism support",
-        "National climate policy development and review",
-        "Biennial Transparency Report (BTR) preparation",
-        "Enhanced Transparency Framework (ETF) implementation",
-        "Climate finance access and project development",
-        "Climate modelling: MARKAL/TIMES, LEAP, MAGICC/SCENGEN and more"
-      ]
+    "alignmentGreenTaxonomy": {
+      "title": "Alignment with Green Taxonomy",
+      "subtitle": "AFD, NBG & EU criteria",
+      "description": "Evaluation of projects for banks, investors and developers against green taxonomy (AFD/NBG/EU) technical criteria and verification of green-loan eligibility. Portfolio screening and identification of potentially green projects.",
+      "details": []
+    },
+    "corporateGhgInventory": {
+      "title": "Corporate GHG Inventory",
+      "subtitle": "ISO 14064 & GHG Protocol",
+      "description": "Development of Corporate Greenhouse Gas inventory using ISO14 Standard and/or GHG protocol . Support in verification process of GHG inventory.",
+      "details": []
     }
   },
   "ourWork": {
     "hero": {
       "kicker": "Portfolio",
       "title": "Our Work",
-      "lead": "A selection of projects and engagements where Niavi Consulting and GreenStream Consulting have delivered measurable sustainability outcomes for our clients.",
-      "alt": "Solar energy"
+      "lead": "We are a trusted partner in driving sustainable progress, empowering businesses, financial institutions, private and public sectors with data-driven insights and tailored solutions to meet their sustainability goals. Our commitment to accuracy and excellence helps our clients navigate the path to a greener, more sustainable future with confidence, increasing business efficiency while reducing energy consumption, lowering costs, and minimizing environmental impact.",
+      "alt": "Solar panels on building"
+    },
+    "status": {
+      "ongoing": "Ongoing",
+      "completed": "Completed"
     },
     "stats": {
       "satisfaction": "Client Satisfaction Rate",
-      "projects": "Completed Projects",
-      "areas": "Service Areas",
+      "projects": "Impact Assessments Delivered",
+      "areas": "Financial Institutions Engaged",
       "years": "Years of Expertise"
     },
     "cta": {
@@ -228,41 +198,67 @@
     },
     "projects": {
       "p1": {
-        "category": "Green Taxonomy",
-        "title": "Green Taxonomy Alignment Assessment",
-        "description": "Comprehensive assessment of a financial institution's lending portfolio against EU and national green taxonomy criteria, enabling access to green finance instruments.",
-        "tags": ["EU Taxonomy", "Green Finance", "Reporting"]
+        "category": "Green Growth Fund",
+        "title": "Expert Evaluation of Green Mitigation Pipelines — Green Growth Fund",
+        "status": "ongoing",
+        "description": "Deliver technical and strategic advisory services to the GGF Technical Assistance Facility, covering the screening of potentially green projects and loans submitted by Georgian financial institutions, eligibility assessment, and GHG emission impact analysis.",
+        "highlight": "Since June 2024, Niavi Consulting has been working with 5 financial institutions and submitted more than 20 impact assessments."
       },
       "p2": {
-        "category": "EDGE Certification",
-        "title": "Residential Complex EDGE Certification",
-        "description": "Full EDGE certification support for a multi-unit residential development in Tbilisi, achieving over 20% resource efficiency in energy, water, and embodied energy.",
-        "tags": ["EDGE", "Green Building", "IFC", "Residential"]
+        "category": "TBC Bank",
+        "title": "Assessment of AFD Taxonomy Compliant Mitigation Projects — TBC",
+        "status": "ongoing",
+        "description": "Work closely with TBC Bank to identify, assess and report AFD-taxonomy-eligible investments to Proparco.",
+        "highlight": "During the first year Niavi Consulting performed portfolio screening, data collection, and detailed assessments of 21 unique projects across various sectors."
       },
       "p3": {
-        "category": "GHG Inventory",
-        "title": "National GHG Inventory Development",
-        "description": "Development of a comprehensive national GHG inventory covering all sectors — Energy, IPPU, Agriculture, FOLU, and Waste — in compliance with IPCC 2006 guidelines.",
-        "tags": ["GHG Inventory", "IPCC", "National", "UNFCCC"]
+        "category": "Access Bank",
+        "title": "Expert Services for EDGE Certification — Global Climate Partnership Fund TA",
+        "status": "ongoing",
+        "description": "Niavi Consulting provides EDGE Expert support to a leading bank in Baku, Azerbaijan. The expert services include guiding the certification process for the bank's head office building and advising on energy, water, and material efficiency measures to ensure it meets all EDGE requirements for successful certification."
       },
       "p4": {
-        "category": "Climate Consulting",
-        "title": "Biennial Transparency Report Preparation",
-        "description": "End-to-end preparation of a Biennial Transparency Report (BTR) under the Paris Agreement Enhanced Transparency Framework for submission to the UNFCCC.",
-        "tags": ["BTR", "Paris Agreement", "ETF", "Reporting"]
+        "category": "National Bank of Georgia",
+        "title": "Green Taxonomy Implementation — National Bank of Georgia",
+        "status": "completed",
+        "description": "Provided technical support to National Bank of Georgia in portfolio screening and verification of reported loans by financial institutions.",
+        "highlight": "During 2023–24, GreenStream Consulting conducted screening, prepared evaluation templates for all national green taxonomy categories and performed verification of ~70% (in value) of the reported loans portfolio."
       },
       "p5": {
-        "category": "Energy Audit",
-        "title": "Commercial Building Energy Performance Audit",
-        "description": "Detailed energy audit of a large commercial office complex, identifying energy saving measures delivering an estimated 35% reduction in annual energy costs.",
-        "tags": ["Energy Audit", "Commercial", "ASHRAE", "Efficiency"]
+        "category": "Galt & Taggart",
+        "title": "EDGE Certification & Green Bond Framework Preparation — Galt & Taggart",
+        "status": "completed",
+        "description": "In collaboration with Galt & Taggart, Niavi Consulting — led by an EDGE Expert — managed the full certification process for IG Development Georgia across its large-scale commercial projects: City Mall Saburtalo, City Mall Gldani, and City Tower. The delivered scope comprised EDGE Advance certification for two post-construction projects and one design-stage project, preparation of the Green Bond Framework, and technical support during the SPO process."
       },
       "p6": {
-        "category": "Corporate GHG",
-        "title": "Corporate Carbon Footprint Assessment",
-        "description": "Scope 1, 2 and 3 corporate GHG inventory for a major regional company, developed in accordance with the GHG Protocol Corporate Standard and ISO 14064.",
-        "tags": ["ISO 14064", "GHG Protocol", "Corporate", "Scope 3"]
+        "category": "GIZ",
+        "title": "Climate Action Plan Evaluation — GIZ",
+        "status": "completed",
+        "description": "Evaluation of factual GHG emission savings within Georgia's 2021–2023 Climate Action Plan. Sectors covered: Energy, Transport, LULUCF."
+      },
+      "p7": {
+        "category": "Green Growth Fund",
+        "title": "Methodology for Building Baselines — Green Growth Fund",
+        "status": "completed",
+        "description": "Developed a methodology for GGF Technical Assistance facility to establish baseline heating and cooling energy demand for local residential and hotel buildings.",
+        "highlight": "Using this approach, Niavi Consulting assessed 25 projects across Georgia and determined baseline values for three distinct climatic zones."
+      },
+      "p8": {
+        "category": "World Bank",
+        "title": "World Bank Project",
+        "status": "completed",
+        "description": "GreenStream Consulting supported the World Bank in the development of the Country Climate and Development Report (CCDR) for Georgia by preparing energy-sector emissions projections under a stated-policies scenario and three least-cost decarbonization pathways aligned with a 2050 net-zero trajectory. The analysis used an integrated energy system model linked with non-energy sector projections and soft-linked to the World Bank's macroeconomic model to align investment levels, the energy mix and demand. Sensitivity assessments covered electricity and gas prices and hydropower availability under different climate scenarios."
+      },
+      "p9": {
+        "category": "Udabno LLC",
+        "title": "Corporate GHG Inventory — Udabno LLC",
+        "status": "completed",
+        "description": "GreenStream Consulting prepared a comprehensive corporate greenhouse gas (GHG) emissions inventory encompassing the company's core operational activities. The assignment further included the identification of priority mitigation measures and the development of strategic recommendations on potential participation in carbon trading mechanisms to support emissions reduction and monetisation."
       }
+    },
+    "partners": {
+      "kicker": "Affiliations",
+      "title": "Our Partners"
     }
   },
   "contact": {
@@ -280,7 +276,14 @@
       "annaLabel": "Anna Sikharulidze (GreenStream)",
       "natoLabel": "Nato Lomidze (Niavi)",
       "servicesTitle": "Our Services",
-      "serviceList": ["Green Taxonomy", "EDGE Certification", "Energy Audit", "Emissions Reduction", "Climate Change Consulting"]
+      "serviceList": [
+        "Energy Efficiency Consulting",
+        "Green Building & EDGE Certification",
+        "Energy & Climate Modelling",
+        "Sustainable Development Advisory",
+        "Alignment with Green Taxonomy",
+        "Corporate GHG Inventory"
+      ]
     },
     "form": {
       "successTitle": "Message Sent!",
@@ -297,13 +300,16 @@
       "placeholderCompany": "Your organisation",
       "placeholderMessage": "Tell us about your project or inquiry...",
       "submit": "Send Message",
+      "submitting": "Sending...",
+      "submitError": "Something went wrong. Please try again or email us directly.",
       "responseNote": "We typically respond within 1–2 business days.",
       "selectService": "Select a service...",
-      "svcGreenTaxonomy": "Green Taxonomy",
-      "svcEdge": "EDGE Certification",
-      "svcEnergy": "Energy Audit",
-      "svcEmissions": "Emissions Reduction",
-      "svcClimate": "Climate Change Consulting",
+      "svcEnergyEfficiency": "Energy Efficiency Consulting",
+      "svcGreenBuildingEdge": "Green Building & EDGE Certification",
+      "svcEnergyClimateModelling": "Energy & Climate Modelling",
+      "svcSustainableAdvisory": "Sustainable Development Advisory",
+      "svcGreenTaxonomy": "Alignment with Green Taxonomy",
+      "svcCorporateGhg": "Corporate GHG Inventory",
       "svcOther": "Other / Multiple Services"
     },
     "map": {
@@ -314,6 +320,29 @@
   },
   "meta": {
     "title": "Niavi Consulting | GreenStream Consulting",
-    "description": "Our mission is to provide innovative solutions that contribute to a greener and more sustainable future."
+    "description": "Niavi Consulting and GreenStream Consulting deliver climate policy, green finance, EDGE certification, GHG accounting and sustainability advisory in Tbilisi, Georgia.",
+    "keywords": "Niavi Consulting, GreenStream Consulting, sustainability consulting Georgia, green finance, EDGE certification, GHG inventory, climate policy, Tbilisi",
+    "pages": {
+      "home": {
+        "title": "Niavi Consulting | GreenStream Consulting — Sustainability Experts in Georgia",
+        "description": "Empowering sustainable progress through green finance, EDGE certification, GHG accounting and climate advisory. Based in Tbilisi, Georgia."
+      },
+      "about": {
+        "title": "Our Team | Niavi Consulting & GreenStream Consulting",
+        "description": "Meet our multidisciplinary team of local and international experts in climate policy, green finance, EDGE certification and GHG accounting."
+      },
+      "services": {
+        "title": "Services | Energy Efficiency, EDGE & Green Taxonomy — Niavi Consulting",
+        "description": "Energy efficiency consulting, EDGE certification, climate modelling, green taxonomy alignment, corporate GHG inventories and sustainable development advisory."
+      },
+      "ourWork": {
+        "title": "Our Work | Sustainability Projects — Niavi Consulting",
+        "description": "Portfolio of green finance, EDGE certification, climate policy and GHG impact projects for banks, investors and organisations across Georgia."
+      },
+      "contact": {
+        "title": "Contact Us | Niavi Consulting & GreenStream Consulting",
+        "description": "Get in touch with our team in Tbilisi, Georgia. Discuss your sustainability, green finance or certification project with Niavi Consulting."
+      }
+    }
   }
 }

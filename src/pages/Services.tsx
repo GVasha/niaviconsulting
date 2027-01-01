@@ -3,38 +3,51 @@ import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 
-const serviceIds = ['greenTaxonomy', 'edge', 'energyAudit', 'emissions', 'climate'] as const
+const serviceIds = [
+  'energyEfficiency',
+  'greenBuildingEdge',
+  'energyClimateModelling',
+  'sustainableDevelopmentAdvisory',
+  'alignmentGreenTaxonomy',
+  'corporateGhgInventory',
+] as const
 
 const serviceImages: Record<(typeof serviceIds)[number], string> = {
-  greenTaxonomy: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&q=80',
-  edge: 'https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80',
-  energyAudit: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=800&q=80',
-  emissions: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80',
-  climate: 'https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=800&q=80',
+  energyEfficiency: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=800&q=80',
+  greenBuildingEdge: 'https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80',
+  energyClimateModelling: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80',
+  sustainableDevelopmentAdvisory: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=800&q=80',
+  alignmentGreenTaxonomy: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&q=80',
+  corporateGhgInventory: 'https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?w=800&q=80',
 }
 
 const serviceIcons: Record<(typeof serviceIds)[number], ReactNode> = {
-  greenTaxonomy: (
-    <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-    </svg>
-  ),
-  edge: (
-    <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-    </svg>
-  ),
-  energyAudit: (
+  energyEfficiency: (
     <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
     </svg>
   ),
-  emissions: (
+  greenBuildingEdge: (
+    <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+    </svg>
+  ),
+  energyClimateModelling: (
+    <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+    </svg>
+  ),
+  sustainableDevelopmentAdvisory: (
     <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
     </svg>
   ),
-  climate: (
+  alignmentGreenTaxonomy: (
+    <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+    </svg>
+  ),
+  corporateGhgInventory: (
     <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z" />
     </svg>
@@ -60,7 +73,7 @@ export function Services() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            className="max-w-2xl"
+            className="max-w-3xl"
           >
             <span className="text-green-300 font-semibold text-sm uppercase tracking-widest">{t('servicesPage.hero.kicker')}</span>
             <h1 className="font-display text-5xl md:text-6xl font-bold text-white mt-3 mb-6">{t('servicesPage.hero.title')}</h1>
@@ -73,7 +86,8 @@ export function Services() {
         <div className="max-w-7xl mx-auto px-6 lg:px-12 space-y-20">
           {serviceIds.map((sid, i) => {
             const title = t(`servicesPage.${sid}.title`)
-            const details = t(`servicesPage.${sid}.details`, { returnObjects: true }) as string[]
+            const rawDetails = t(`servicesPage.${sid}.details`, { returnObjects: true })
+            const details = Array.isArray(rawDetails) ? (rawDetails as string[]).filter(Boolean) : []
             return (
               <motion.div
                 key={sid}
@@ -99,16 +113,18 @@ export function Services() {
                   </span>
                   <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0d3d24] mt-2 mb-4">{title}</h2>
                   <p className="text-[#3d524a] leading-relaxed mb-6">{t(`servicesPage.${sid}.description`)}</p>
-                  <ul className="space-y-2.5">
-                    {details.map((detail) => (
-                      <li key={detail} className="flex gap-3 text-sm text-[#3d524a]">
-                        <span className="w-5 h-5 rounded-full bg-green-100 text-[#1a7a4a] flex items-center justify-center flex-shrink-0 text-xs font-bold mt-0.5">
-                          ✓
-                        </span>
-                        {detail}
-                      </li>
-                    ))}
-                  </ul>
+                  {details.length > 0 ? (
+                    <ul className="space-y-2.5">
+                      {details.map((detail) => (
+                        <li key={detail} className="flex gap-3 text-sm text-[#3d524a]">
+                          <span className="w-5 h-5 rounded-full bg-green-100 text-[#1a7a4a] flex items-center justify-center flex-shrink-0 text-xs font-bold mt-0.5">
+                            ✓
+                          </span>
+                          {detail}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
                 </div>
               </motion.div>
             )

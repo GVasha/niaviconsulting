@@ -1,0 +1,16 @@
+{
+  "name": "Niavi Consulting | GreenStream Consulting",
+  "short_name": "Niavi",
+  "description": "Climate, sustainability and green finance consulting in Tbilisi, Georgia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6faf8",
+  "theme_color": "#0d3d24",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

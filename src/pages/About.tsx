@@ -1,15 +1,5 @@
-import type { ReactNode } from 'react'
 import { motion } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 30 },
-  show: (i: number = 0) => ({
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.6, delay: i * 0.1, ease: 'easeOut' as const },
-  }),
-}
 
 const TEAM_PORTRAIT_H_DEFAULT = 'h-[180px] sm:h-[200px] md:h-[210px]'
 const TEAM_PORTRAIT_H_TALL = 'h-[360px] sm:h-[400px] md:h-[420px]'
@@ -69,31 +59,6 @@ function TeamMetaBand({
   )
 }
 
-const advantageIds = ['proven', 'tailored', 'deep', 'team'] as const
-
-const advantageIcons: Record<(typeof advantageIds)[number], ReactNode> = {
-  proven: (
-    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-    </svg>
-  ),
-  tailored: (
-    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z" />
-    </svg>
-  ),
-  deep: (
-    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-    </svg>
-  ),
-  team: (
-    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-    </svg>
-  ),
-}
-
 const leadershipKeys = ['anna', 'nato'] as const
 const leadershipImages: Record<(typeof leadershipKeys)[number], string> = {
   anna: '/team-anna-sikharulidze.png',
@@ -117,8 +82,6 @@ const technicalImages: Record<(typeof technicalKeys)[number], string> = {
 export function About() {
   const { t } = useTranslation()
 
-  const partnerItems = t('about.partners.items', { returnObjects: true }) as string[]
-
   return (
     <div className="pt-20">
       <section className="relative py-24 overflow-hidden">
@@ -141,45 +104,6 @@ export function About() {
             <h1 className="font-display text-5xl md:text-6xl font-bold text-white mt-3 mb-6">{t('about.hero.title')}</h1>
             <p className="text-white/85 text-lg leading-relaxed">{t('about.hero.lead')}</p>
           </motion.div>
-        </div>
-      </section>
-
-      <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-6 lg:px-12">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="text-center mb-16"
-          >
-            <span className="text-[#1a7a4a] font-semibold text-sm uppercase tracking-widest">
-              {t('about.advantageSection.kicker')}
-            </span>
-            <h2 className="font-display text-4xl md:text-5xl font-bold text-[#0d3d24] mt-3">{t('about.advantageSection.title')}</h2>
-          </motion.div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {advantageIds.map((id, i) => (
-              <motion.div
-                key={id}
-                variants={fadeUp}
-                initial="hidden"
-                whileInView="show"
-                viewport={{ once: true }}
-                custom={i}
-                className="flex gap-5 p-8 rounded-2xl border border-gray-100 bg-[#f6faf8] card-hover"
-              >
-                <div className="w-12 h-12 rounded-xl bg-[#1a7a4a] text-white flex items-center justify-center flex-shrink-0 mt-0.5">
-                  {advantageIcons[id]}
-                </div>
-                <div>
-                  <h3 className="font-display font-bold text-[#0d3d24] text-xl mb-2">{t(`about.advantages.${id}.title`)}</h3>
-                  <p className="text-[#3d524a] text-sm leading-relaxed">{t(`about.advantages.${id}.desc`)}</p>
-                </div>
-              </motion.div>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -249,8 +173,7 @@ export function About() {
             transition={{ duration: 0.6 }}
             className="mx-auto mb-12 max-w-2xl text-center"
           >
-            <span className="text-[#1a7a4a] font-semibold text-sm uppercase tracking-widest">{t('about.admin.kicker')}</span>
-            <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0d3d24] mt-2">{t('about.admin.title')}</h2>
+            <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0d3d24]">{t('about.admin.title')}</h2>
           </motion.div>
 
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4 lg:gap-8">
@@ -285,8 +208,7 @@ export function About() {
               transition={{ duration: 0.6 }}
               className="mb-10 text-center"
             >
-              <span className="text-[#1a7a4a] font-semibold text-sm uppercase tracking-widest">{t('about.technical.kicker')}</span>
-              <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0d3d24] mt-2">{t('about.technical.title')}</h2>
+              <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0d3d24]">{t('about.technical.title')}</h2>
             </motion.div>
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4 lg:gap-8">
               {technicalKeys.map((memberKey, i) => {
@@ -312,27 +234,6 @@ export function About() {
               })}
             </div>
           </div>
-        </div>
-      </section>
-
-      <section className="py-20 bg-[#f6faf8]">
-        <div className="max-w-7xl mx-auto px-6 lg:px-12 text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
-            <span className="text-[#1a7a4a] font-semibold text-sm uppercase tracking-widest">{t('about.partners.kicker')}</span>
-            <h2 className="font-display text-3xl font-bold text-[#0d3d24] mt-2 mb-12">{t('about.partners.title')}</h2>
-            <div className="flex flex-wrap justify-center items-center gap-10">
-              {partnerItems.map((partner) => (
-                <div key={partner} className="px-6 py-3 rounded-full border-2 border-green-200 text-[#3d524a] text-sm font-medium bg-white">
-                  {partner}
-                </div>
-              ))}
-            </div>
-          </motion.div>
         </div>
       </section>
     </div>
